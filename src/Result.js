@@ -69,7 +69,7 @@ export default function ResultScreen({ navigation, route }) {
             navigation.goBack();
           }
         };
-        loadStoredResult();
+        void loadStoredResult();
       }
     }, [initialResult, navigation, t])
   );
