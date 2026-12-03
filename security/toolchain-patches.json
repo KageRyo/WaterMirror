@@ -1,9 +1,9 @@
 {
   "mcpVersion": "0.2.4",
   "zodVersion": "4.6.7",
-  "forgeVersion": "1.4.3",
-  "forgeResolved": "https://registry.npmjs.org/node-forge/-/node-forge-1.4.3.tgz",
-  "forgeRsaSha256": "6632e195295ce76f6bb9131ee770dcd6cc1ee4ffac7906302208b00faf95a87f",
+  "forgeVersion": "1.4.4",
+  "forgeResolved": "https://registry.npmjs.org/node-forge/-/node-forge-1.4.4.tgz",
+  "forgeRsaSha256": "7de298acd2ecc2124763430c9d139a2c4cdf9958b1402962f7455703e992cb63",
   "patches": [
     {
       "path": "dist/TunnelMcpServerProxy.js",

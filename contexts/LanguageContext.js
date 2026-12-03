@@ -9,7 +9,7 @@ export const LanguageProvider = ({ children }) => {
   const [currentLanguage, setCurrentLanguage] = useState('zh-TW');
 
   useEffect(() => {
-    loadSavedLanguage();
+    void loadSavedLanguage();
   }, []);
 
   const loadSavedLanguage = async () => {
