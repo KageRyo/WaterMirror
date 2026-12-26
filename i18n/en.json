@@ -122,7 +122,7 @@
       "inputError": "Input data may be incorrect"
     },
     "comments": {
-      "excellent": "Your water quality is excellent and can be used for various purposes. WQI5 covers only five indicators, so it cannot show whether the water is safe to drink.",
+      "excellent": "Your water quality is excellent and can be used for various purposes. This only assesses water-quality parameters. It is not a test against drinking-water standards.",
       "good": "Your water quality is good and can be used as tap water source, aquaculture, industrial, recreational, and irrigation purposes.",
       "fair": "Your water quality is acceptable and can be used as tap water source with special treatment. Suitable for rough fish farming, industrial use, recreation, and irrigation.",
       "poor": "Your water quality is below average, only suitable for irrigation or industrial cooling.",
