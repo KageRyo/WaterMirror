@@ -5,10 +5,11 @@
 WaterMirror is a cross-platform mobile frontend for WQI5-based current-state water quality assessment.
 
 <p align="center">
-  <img src="docs/screenshots/readme-flow.png" width="100%" alt="WaterMirror home screen, manual input with the direct WQI5 formula selected, and assessment result" />
+  <img src="docs/screenshots/en/input.png" width="49%" alt="Input Data screen in English, with five sample values, the Direct WQI5 model selected, and the backend ready" />
+  <img src="docs/screenshots/en/result.png" width="49%" alt="View Report screen in English for the same sample: overall score 61.48, Fair, with the score range, use text, and two charts comparing it with the reference data" />
 </p>
 
-<p align="center"><sub>Sample measurements, assessed by a local WQSurrogateModels 2.3.0 backend with the direct WQI5 formula.</sub></p>
+<p align="center"><sub>Sample measurements in the web build, assessed by a local WQSurrogateModels 2.3.0 backend with the direct WQI5 formula.</sub></p>
 
 It allows users to:
 
@@ -63,7 +64,7 @@ APKs support HTTP IP addresses; HTTPS is recommended for public services.
 The saved address overrides the initial build-time URL and survives restarts.
 Release builds without a default URL prompt for configuration before data entry.
 
-<img src="docs/screenshots/backend-settings.png" width="360" alt="Backend settings with an example HTTP LAN IP address" />
+<img src="docs/screenshots/en/settings.png" width="360" alt="Backend address screen in English, with an example HTTP LAN address, a note that HTTP is unencrypted, and buttons to test and save" />
 
 The screenshot uses an example LAN address; it does not identify a public service.
 
@@ -136,6 +137,8 @@ Example row:
 
 ## Documentation
 
+- [Product](PRODUCT.md): who it is for, what it does and refuses to do, and its tone
+- [Design](DESIGN.md): colors, type, components, and accessibility rules shared with the website
 - [Privacy Policy](PRIVACY.md)
 - [Backend Integration](docs/backend-integration.md)
 - [CSV Format](docs/csv-format.md)
