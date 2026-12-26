@@ -60,7 +60,6 @@ The app does not follow this file everywhere yet. Fix these in their own change,
 | --- | --- | --- |
 | `alerts.disclaimer` in `i18n/*.json` | "AI analysis systems like WaterMirror may still have errors…" | The default is a formula, not AI |
 | `app.subtitle` in `i18n/*.json` | "Intelligent Water Quality Analysis and Improvement Assessment System" | Same, and it promises more than the app does |
-| `result.comments.excellent` in `i18n/*.json` | "With chlorine disinfection, it can be directly consumed." | Reads as a drinking-water claim. The website's band table has a similar line, but adds that drinking-water standards still apply |
 | `calc.buttons.clear` in `i18n/en.json` | The button that clears the fields says "Delete" | The privacy policy calls it **Clear**, and it does not delete stored data |
 | Bottom of `src/Home.js` | One sentence is written in Chinese for every language | All languages should be equal |
 | CSV example in `README.md` and `docs/csv-format.md` | `DO` is `7.2` | Looks like mg/L, but the app expects percent saturation |
@@ -68,5 +67,4 @@ The app does not follow this file everywhere yet. Fix these in their own change,
 ## Open questions
 
 - Who is the main audience: field staff, students, researchers, or the public? The answer would change how much the app explains.
-- Should the text for the top band mention drinking at all?
 - Which logo is the main brand? See [DESIGN.md](DESIGN.md#open-questions).
