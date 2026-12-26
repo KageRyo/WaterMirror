@@ -30,7 +30,7 @@ Do not assume that readers know what WQI5 is or that they read English.
 ## What it refuses to do
 
 - **It never works out a score or a band itself.** The backend is the only source, so every client gives the same answer. See [Result Fields](docs/result-fields.md).
-- **It can't tell you if water is safe to drink.** WQI5 looks at five indicators and skips bacteria, metals, and other pollutants. Even water in a good band needs a proper test before anyone drinks it.
+- **It does not test drinking water.** It only assesses water-quality parameters and is not a test against drinking-water standards. WQI5 uses five indicators and skips bacteria, metals, and other pollutants.
 - **It won't stand in for a lab.** When the answer really matters, send a sample to a lab or ask an expert.
 - **It does not predict the future.** A result describes one sample as it was measured.
 - **It does not hide where data goes.** There is no account. Data goes to the backend the user chose. See the [Privacy Policy](PRIVACY.md).
