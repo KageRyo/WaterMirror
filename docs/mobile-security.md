@@ -37,4 +37,4 @@ CVE-2026-93753, associated with GHSA-gcqx-w48m-w2h4 for deepmerge, was rejected 
 
 The Expo SDK 57 patch update no longer installs deepmerge. The historical classification above does not exempt other deepmerge findings, and the audit gate retains its high/critical blocking policy.
 
-Remove the local MCP patch only after its official package ships a compatible fix and the same checks pass. These dependencies belong to the Expo development/build toolchain; this change does not claim that the published mobile binary contained the vulnerable Node APIs.
+Remove the local MCP patch only after its official package ships a compatible fix and the same checks pass. These dependencies belong to the Expo development/build toolchain.
