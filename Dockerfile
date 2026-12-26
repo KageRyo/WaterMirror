@@ -1,4 +1,4 @@
-FROM node:22.23.5
+FROM node:22.24.0
 
 # 安裝必要的工具
 RUN apt-get update \
