@@ -62,7 +62,6 @@ The app does not follow this file everywhere yet. Fix these in their own change,
 | `app.subtitle` in `i18n/*.json` | "Intelligent Water Quality Analysis and Improvement Assessment System" | Same, and it promises more than the app does |
 | `calc.buttons.clear` in `i18n/en.json` | The button that clears the fields says "Delete" | The privacy policy calls it **Clear**, and it does not delete stored data |
 | Bottom of `src/Home.js` | One sentence is written in Chinese for every language | All languages should be equal |
-| CSV example in `README.md` and `docs/csv-format.md` | `DO` is `7.2` | Looks like mg/L, but the app expects percent saturation |
 
 ## Open questions
 

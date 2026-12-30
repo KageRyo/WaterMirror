@@ -46,7 +46,7 @@ Example assessment request body:
 
 ```json
 {
-  "DO": 7.2,
+  "DO": 85,
   "BOD": 2.1,
   "NH3N": 0.3,
   "EC": 450,

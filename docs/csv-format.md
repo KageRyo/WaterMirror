@@ -14,9 +14,21 @@ Column order should match the header above.
 
 ```csv
 DO,BOD,NH3N,EC,SS
-7.2,3.1,0.5,280,45
-6.8,2.9,0.4,300,38
+85,3.1,0.5,280,45
+80,2.9,0.4,300,38
 ```
+
+## Units
+
+| Column | Unit |
+| --- | --- |
+| `DO` | Percent saturation |
+| `BOD` | mg/L |
+| `NH3N` | mg/L |
+| `EC` | μmho/cm, the same as μS/cm |
+| `SS` | mg/L |
+
+Convert `DO` before uploading if your meter shows mg/L. A value such as `7.2` is accepted, but it is read as 7.2% saturation and lowers the score: the first example row scores 67.2 (Fair) with `85` and 49.5 (Poor) with `7.2`.
 
 ## Notes
 

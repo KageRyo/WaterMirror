@@ -132,8 +132,10 @@ DO,BOD,NH3N,EC,SS
 Example row:
 
 ```text
-7.2,3.1,0.5,280,45
+85,3.1,0.5,280,45
 ```
+
+`DO` is percent saturation, not mg/L. See [CSV format](docs/csv-format.md) for all units.
 
 ## Documentation
 
