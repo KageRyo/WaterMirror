@@ -32,6 +32,24 @@ test('RSA verification rejects extra nested DigestAlgorithm fields while accepti
   }
 });
 
+test('Expo code signing still issues, reads and validates certificates with the pinned forge', () => {
+  const cliRequire = createRequire(createRequire(require.resolve('expo/package.json')).resolve('@expo/cli/package.json'));
+  const signing = cliRequire('@expo/code-signing-certificates');
+  const keyPair = signing.generateKeyPair();
+  const day = 24 * 60 * 60 * 1000;
+  const issued = signing.generateSelfSignedCodeSigningCertificate({
+    keyPair, commonName: 'WaterMirror fixture',
+    validityNotBefore: new Date(Date.now() - day), validityNotAfter: new Date(Date.now() + day),
+  });
+  const certificate = signing.convertCertificatePEMToCertificate(signing.convertCertificateToCertificatePEM(issued));
+  const restored = signing.convertKeyPairPEMToKeyPair(signing.convertKeyPairToPEM(keyPair));
+  assert.doesNotThrow(() => signing.validateSelfSignedCertificate(certificate, restored));
+  assert.throws(() => signing.validateSelfSignedCertificate(certificate, signing.generateKeyPair()));
+
+  const request = signing.convertCSRPEMToCSR(signing.convertCSRToCSRPEM(signing.generateCSR(keyPair, 'WaterMirror fixture')));
+  assert.equal(request.verify(), true);
+});
+
 test('oversized constrained Zod collections reject before parsing their elements', async () => {
   for (const async of [false, true]) {
     for (const collection of ['array', 'set', 'map']) {
